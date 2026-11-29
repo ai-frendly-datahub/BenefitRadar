@@ -1,24 +1,24 @@
 {
   "category": "benefit",
-  "generated_at": "2026-11-28T07:01:11.243230+00:00",
+  "generated_at": "2026-11-29T06:31:08.290237+00:00",
   "operational_depth_note": "Deadline, eligibility, and selection-result signals are tracked separately; benefit summaries must not be treated as final application eligibility.",
   "summary": {
     "total_sources": 44,
     "tracked_sources": 7,
-    "fresh_sources": 3,
+    "fresh_sources": 2,
     "quiet_sources": 0,
-    "stale_sources": 1,
+    "stale_sources": 2,
     "missing_sources": 3,
     "missing_event_sources": 0,
     "unknown_event_date_sources": 0,
     "not_tracked_sources": 6,
     "skipped_disabled_sources": 31,
     "collection_error_count": 0,
-    "unique_program_key_count": 18,
-    "deadline_with_program_key_events": 8,
-    "support_program_notice_events": 12,
-    "application_deadline_events": 8,
-    "eligibility_rule_events": 12,
+    "unique_program_key_count": 16,
+    "deadline_with_program_key_events": 7,
+    "support_program_notice_events": 10,
+    "application_deadline_events": 7,
+    "eligibility_rule_events": 10,
     "selection_result_events": 4
   },
   "sources": [
@@ -164,11 +164,11 @@
       "tracked": true,
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
-      "status": "fresh",
-      "article_count": 4,
-      "event_count": 4,
+      "status": "stale",
+      "article_count": 3,
+      "event_count": 3,
       "latest_event_at": "2026-11-25T17:32:23+00:00",
-      "age_days": 2.56,
+      "age_days": 3.54,
       "latest_title": "자산운용 전문위원 채용 최종합격자 공고",
       "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100890",
       "latest_program_id": "",
@@ -354,10 +354,10 @@
       "event_model": "eligibility_rule",
       "freshness_sla_days": 3,
       "status": "fresh",
-      "article_count": 20,
+      "article_count": 19,
       "event_count": 5,
       "latest_event_at": "2026-11-28T01:01:50+00:00",
-      "age_days": 0.25,
+      "age_days": 1.23,
       "latest_title": "2027 조리환경 식품매개감염병 감염관리 안내서 신청 안내",
       "latest_url": "https://news.seoul.go.kr/welfare/archives/585022",
       "latest_program_id": "585022",
@@ -388,7 +388,7 @@
       "article_count": 4,
       "event_count": 4,
       "latest_event_at": "2026-11-26T15:00:01+00:00",
-      "age_days": 1.67,
+      "age_days": 2.65,
       "latest_title": "[괴산서울농장] '자연울림 맛의울림(김장편)-2' 프로그램 (12.5) 추첨결과 안내",
       "latest_url": "https://news.seoul.go.kr/gov/archives/582143",
       "latest_program_id": "582143",
@@ -416,10 +416,10 @@
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
       "status": "stale",
-      "article_count": 4,
-      "event_count": 4,
+      "article_count": 3,
+      "event_count": 3,
       "latest_event_at": "2026-11-23T13:47:14+00:00",
-      "age_days": 4.72,
+      "age_days": 5.7,
       "latest_title": "KIST와 함께하는 과학 진로 특강 시리즈 (4,5회차) 참여자 모집 안내",
       "latest_url": "https://news.seoul.go.kr/economy/archives/575344",
       "latest_program_id": "575344",
@@ -1896,145 +1896,6 @@
       "eligibility_fields": {
         "Region": [
           "서울"
-        ]
-      }
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "eligibility_rule",
-      "title": "근로복지공단 별정직 본부장 모집공고(광주지역, 대구지역)",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100574",
-      "event_at": "2026-11-16T18:15:03+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:근로복지공단-별정직-본부장-모집공고-광주지역-대구지역",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "대구",
-          "광주"
-        ]
-      }
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "support_program_notice",
-      "title": "근로복지공단 별정직 본부장 모집공고(광주지역, 대구지역)",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100574",
-      "event_at": "2026-11-16T18:15:03+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:근로복지공단-별정직-본부장-모집공고-광주지역-대구지역",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "대구",
-          "광주"
-        ]
-      }
-    },
-    {
-      "source": "서울시 경제",
-      "event_model": "application_deadline",
-      "title": "2027년 상반기 서울 동행일자리 6,500여 명 모집…11월 23일까지 신청",
-      "url": "https://news.seoul.go.kr/economy/archives/575178",
-      "event_at": "2026-11-06T00:00:00+00:00",
-      "program_id": "575178",
-      "program_key": "id:575178",
-      "application_deadline": "2026-11-06",
-      "application_start_date": "2026-11-23",
-      "application_channels": [
-        "visit"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "IncomeCondition": [
-          "소득",
-          "재산"
-        ],
-        "Region": [
-          "서울"
-        ],
-        "AgeCondition": [
-          "18+"
-        ]
-      }
-    },
-    {
-      "source": "서울시 경제",
-      "event_model": "eligibility_rule",
-      "title": "2027년 상반기 서울 동행일자리 6,500여 명 모집…11월 23일까지 신청",
-      "url": "https://news.seoul.go.kr/economy/archives/575178",
-      "event_at": "2026-11-11T14:02:43+00:00",
-      "program_id": "575178",
-      "program_key": "id:575178",
-      "application_deadline": "2026-11-06",
-      "application_start_date": "2026-11-23",
-      "application_channels": [
-        "visit"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "IncomeCondition": [
-          "소득",
-          "재산"
-        ],
-        "Region": [
-          "서울"
-        ],
-        "AgeCondition": [
-          "18+"
-        ]
-      }
-    },
-    {
-      "source": "서울시 경제",
-      "event_model": "support_program_notice",
-      "title": "2027년 상반기 서울 동행일자리 6,500여 명 모집…11월 23일까지 신청",
-      "url": "https://news.seoul.go.kr/economy/archives/575178",
-      "event_at": "2026-11-11T14:02:43+00:00",
-      "program_id": "575178",
-      "program_key": "id:575178",
-      "application_deadline": "2026-11-06",
-      "application_start_date": "2026-11-23",
-      "application_channels": [
-        "visit"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "IncomeCondition": [
-          "소득",
-          "재산"
-        ],
-        "Region": [
-          "서울"
-        ],
-        "AgeCondition": [
-          "18+"
         ]
       }
     }
