@@ -1,6 +1,6 @@
 {
   "category": "benefit",
-  "generated_at": "2026-12-01T15:08:28.308934+00:00",
+  "generated_at": "2026-12-02T20:51:28.546834+00:00",
   "operational_depth_note": "Deadline, eligibility, and selection-result signals are tracked separately; benefit summaries must not be treated as final application eligibility.",
   "summary": {
     "total_sources": 44,
@@ -14,12 +14,12 @@
     "not_tracked_sources": 6,
     "skipped_disabled_sources": 31,
     "collection_error_count": 2,
-    "unique_program_key_count": 19,
-    "deadline_with_program_key_events": 7,
-    "support_program_notice_events": 14,
-    "application_deadline_events": 7,
-    "eligibility_rule_events": 8,
-    "selection_result_events": 6
+    "unique_program_key_count": 18,
+    "deadline_with_program_key_events": 6,
+    "support_program_notice_events": 15,
+    "application_deadline_events": 6,
+    "eligibility_rule_events": 5,
+    "selection_result_events": 5
   },
   "sources": [
     {
@@ -165,14 +165,14 @@
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
       "status": "fresh",
-      "article_count": 6,
-      "event_count": 6,
-      "latest_event_at": "2026-11-30T14:00:02+00:00",
-      "age_days": 1.05,
-      "latest_title": "일반직 공무원(행정7급) 경력경쟁채용시험 최종합격자 공고",
-      "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101062",
+      "article_count": 8,
+      "event_count": 8,
+      "latest_event_at": "2026-12-02T20:24:29+00:00",
+      "age_days": 0.02,
+      "latest_title": "2027년 지역산업맞춤형 일자리 지원사업 자치단체 공모",
+      "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200140",
       "latest_program_id": "",
-      "latest_program_key": "title:고용노동부-공지:일반직-공무원-행정7급-경력경쟁채용시험-최종합격자-공고",
+      "latest_program_key": "title:고용노동부-공지:2027년-지역산업맞춤형-일자리-지원사업",
       "latest_application_deadline": "",
       "latest_application_channels": [],
       "latest_benefit_amounts": [],
@@ -354,10 +354,10 @@
       "event_model": "eligibility_rule",
       "freshness_sla_days": 3,
       "status": "stale",
-      "article_count": 19,
-      "event_count": 4,
+      "article_count": 16,
+      "event_count": 2,
       "latest_event_at": "2026-11-28T01:01:50+00:00",
-      "age_days": 3.59,
+      "age_days": 4.83,
       "latest_title": "2027 조리환경 식품매개감염병 감염관리 안내서 신청 안내",
       "latest_url": "https://news.seoul.go.kr/welfare/archives/585022",
       "latest_program_id": "585022",
@@ -385,10 +385,10 @@
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
       "status": "fresh",
-      "article_count": 5,
-      "event_count": 5,
+      "article_count": 4,
+      "event_count": 4,
       "latest_event_at": "2026-12-01T13:37:15+00:00",
-      "age_days": 0.06,
+      "age_days": 1.3,
       "latest_title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
       "latest_url": "https://news.seoul.go.kr/gov/archives/582230",
       "latest_program_id": "582230",
@@ -419,7 +419,7 @@
       "article_count": 3,
       "event_count": 3,
       "latest_event_at": "2026-12-01T17:08:36+00:00",
-      "age_days": 0.0,
+      "age_days": 1.15,
       "latest_title": "컬리,카카오 입점이 고민이라면? 12.10(목) 소상공인 온라인MD웨비나 참여기업 모집",
       "latest_url": "https://news.seoul.go.kr/economy/archives/575506",
       "latest_program_id": "575506",
@@ -641,7 +641,7 @@
       "event_model": "",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 10,
+      "article_count": 8,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -1230,6 +1230,60 @@
   ],
   "events": [
     {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2027년 지역산업맞춤형 일자리 지원사업 자치단체 공모",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200140",
+      "event_at": "2026-12-02T20:24:29+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:2027년-지역산업맞춤형-일자리-지원사업",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {}
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2027년도 국민취업지원제도 청 단위 민간위탁기관 모집 공고 (시범운영)",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200099",
+      "event_at": "2026-12-02T16:29:02+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:2027년도-국민취업지원제도-청-단위-민간위탁기관-모집-공고-시범운영",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {}
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2027년도 국민취업지원제도 민간위탁기관 모집 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200098",
+      "event_at": "2026-12-02T16:27:11+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:2027년도-국민취업지원제도-민간위탁기관-모집-공고",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {}
+    },
+    {
       "source": "서울시 경제",
       "event_model": "application_deadline",
       "title": "컬리,카카오 입점이 고민이라면? 12.10(목) 소상공인 온라인MD웨비나 참여기업 모집",
@@ -1600,70 +1654,6 @@
       }
     },
     {
-      "source": "고용노동부 공지",
-      "event_model": "selection_result",
-      "title": "자산운용 전문위원 채용 최종합격자 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100890",
-      "event_at": "2026-11-25T17:32:23+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:자산운용-전문위원-채용-최종합격자-공고",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "자산운용 전문위원 채용",
-      "eligibility_fields": {}
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "support_program_notice",
-      "title": "자산운용 전문위원 채용 최종합격자 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100890",
-      "event_at": "2026-11-25T17:32:23+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:자산운용-전문위원-채용-최종합격자-공고",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "자산운용 전문위원 채용",
-      "eligibility_fields": {}
-    },
-    {
-      "source": "서울시 복지",
-      "event_model": "eligibility_rule",
-      "title": "건강할 때 더 건강하게! 인플루엔자(독감) 국가예방접종 안내",
-      "url": "https://news.seoul.go.kr/welfare/archives/584921",
-      "event_at": "2026-11-24T15:45:20+00:00",
-      "program_id": "584921",
-      "program_key": "id:584921",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "어르신"
-        ],
-        "LifeStage": [
-          "임신"
-        ],
-        "AgeCondition": [
-          "65+"
-        ]
-      }
-    },
-    {
       "source": "서울시 경제",
       "event_model": "application_deadline",
       "title": "KIST와 함께하는 과학 진로 특강 시리즈 (4,5회차) 참여자 모집 안내",
@@ -1816,11 +1806,11 @@
     {
       "source": "고용노동부 공지",
       "event_model": "selection_result",
-      "title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙 선정계획 공고(제2026-535호)",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100740",
-      "event_at": "2026-11-20T17:13:22+00:00",
+      "title": "자산운용 전문위원 채용 최종합격자 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100890",
+      "event_at": "2026-11-25T17:32:23+00:00",
       "program_id": "",
-      "program_key": "title:고용노동부-공지:2027년도-미래유망분야고졸인력양성사업-신규-트랙-선정계획-공고-제2026-535호",
+      "program_key": "title:고용노동부-공지:자산운용-전문위원-채용-최종합격자-공고",
       "application_deadline": "",
       "application_start_date": "",
       "application_channels": [],
@@ -1828,17 +1818,17 @@
       "selection_result_date": "",
       "selected_count": "",
       "execution_amount": "",
-      "selection_program_title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙",
+      "selection_program_title": "자산운용 전문위원 채용",
       "eligibility_fields": {}
     },
     {
       "source": "고용노동부 공지",
       "event_model": "support_program_notice",
-      "title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙 선정계획 공고(제2026-535호)",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100740",
-      "event_at": "2026-11-20T17:13:22+00:00",
+      "title": "자산운용 전문위원 채용 최종합격자 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100890",
+      "event_at": "2026-11-25T17:32:23+00:00",
       "program_id": "",
-      "program_key": "title:고용노동부-공지:2027년도-미래유망분야고졸인력양성사업-신규-트랙-선정계획-공고-제2026-535호",
+      "program_key": "title:고용노동부-공지:자산운용-전문위원-채용-최종합격자-공고",
       "application_deadline": "",
       "application_start_date": "",
       "application_channels": [],
@@ -1846,71 +1836,17 @@
       "selection_result_date": "",
       "selected_count": "",
       "execution_amount": "",
-      "selection_program_title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙",
+      "selection_program_title": "자산운용 전문위원 채용",
       "eligibility_fields": {}
     },
     {
       "source": "서울시 복지",
-      "event_model": "application_deadline",
-      "title": "서울시립미래형장애인직업재활시설 굿윌스토어 밀알송파점 영업담당(종사자) 채용계획",
-      "url": "https://news.seoul.go.kr/welfare/archives/584836",
-      "event_at": "2026-12-07T00:00:00+00:00",
-      "program_id": "584836",
-      "program_key": "id:584836",
-      "application_deadline": "2026-12-07",
-      "application_start_date": "",
-      "application_channels": [
-        "email"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "장애인"
-        ],
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 복지",
       "event_model": "eligibility_rule",
-      "title": "서울시립미래형장애인직업재활시설 굿윌스토어 밀알송파점 영업담당(종사자) 채용계획",
-      "url": "https://news.seoul.go.kr/welfare/archives/584836",
-      "event_at": "2026-11-20T17:01:23+00:00",
-      "program_id": "584836",
-      "program_key": "id:584836",
-      "application_deadline": "2026-12-07",
-      "application_start_date": "",
-      "application_channels": [
-        "email"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "장애인"
-        ],
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 복지",
-      "event_model": "eligibility_rule",
-      "title": "인플루엔자(독감) 예방접종, 아직 안하셨나요? 건강을 위해 지금 바로 접종하세요!",
-      "url": "https://news.seoul.go.kr/welfare/archives/584811",
-      "event_at": "2026-11-20T13:21:51+00:00",
-      "program_id": "584811",
-      "program_key": "id:584811",
+      "title": "건강할 때 더 건강하게! 인플루엔자(독감) 국가예방접종 안내",
+      "url": "https://news.seoul.go.kr/welfare/archives/584921",
+      "event_at": "2026-11-24T15:45:20+00:00",
+      "program_id": "584921",
+      "program_key": "id:584921",
       "application_deadline": "",
       "application_start_date": "",
       "application_channels": [],
@@ -1920,6 +1856,9 @@
       "execution_amount": "",
       "selection_program_title": "",
       "eligibility_fields": {
+        "TargetGroup": [
+          "어르신"
+        ],
         "LifeStage": [
           "임신"
         ],
@@ -1929,57 +1868,13 @@
       }
     },
     {
-      "source": "서울시 정책뉴스",
-      "event_model": "eligibility_rule",
-      "title": "[괴산서울농장] '자연울림 맛의울림(김장편)' 프로그램 (11.28) 추첨결과 안내",
-      "url": "https://news.seoul.go.kr/gov/archives/582068",
-      "event_at": "2026-11-19T15:00:53+00:00",
-      "program_id": "582068",
-      "program_key": "id:582068",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 정책뉴스",
-      "event_model": "support_program_notice",
-      "title": "[괴산서울농장] '자연울림 맛의울림(김장편)' 프로그램 (11.28) 추첨결과 안내",
-      "url": "https://news.seoul.go.kr/gov/archives/582068",
-      "event_at": "2026-11-19T15:00:53+00:00",
-      "program_id": "582068",
-      "program_key": "id:582068",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
       "source": "고용노동부 공지",
       "event_model": "selection_result",
-      "title": "전문임기제 가급(인공지능) 공무원 경채시험 서류전형 합격자 및 면접시험 일정 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100694",
-      "event_at": "2026-11-19T13:58:34+00:00",
+      "title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙 선정계획 공고(제2026-535호)",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100740",
+      "event_at": "2026-11-20T17:13:22+00:00",
       "program_id": "",
-      "program_key": "title:고용노동부-공지:전문임기제-가급-인공지능-공무원-경채시험-서류전형-합격자-및-면접시험-일정-공고",
+      "program_key": "title:고용노동부-공지:2027년도-미래유망분야고졸인력양성사업-신규-트랙-선정계획-공고-제2026-535호",
       "application_deadline": "",
       "application_start_date": "",
       "application_channels": [],
@@ -1987,17 +1882,17 @@
       "selection_result_date": "",
       "selected_count": "",
       "execution_amount": "",
-      "selection_program_title": "전문임기제 가급(인공지능) 공무원 경채시험 서류전형",
+      "selection_program_title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙",
       "eligibility_fields": {}
     },
     {
       "source": "고용노동부 공지",
       "event_model": "support_program_notice",
-      "title": "전문임기제 가급(인공지능) 공무원 경채시험 서류전형 합격자 및 면접시험 일정 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100694",
-      "event_at": "2026-11-19T13:58:34+00:00",
+      "title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙 선정계획 공고(제2026-535호)",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100740",
+      "event_at": "2026-11-20T17:13:22+00:00",
       "program_id": "",
-      "program_key": "title:고용노동부-공지:전문임기제-가급-인공지능-공무원-경채시험-서류전형-합격자-및-면접시험-일정-공고",
+      "program_key": "title:고용노동부-공지:2027년도-미래유망분야고졸인력양성사업-신규-트랙-선정계획-공고-제2026-535호",
       "application_deadline": "",
       "application_start_date": "",
       "application_channels": [],
@@ -2005,7 +1900,7 @@
       "selection_result_date": "",
       "selected_count": "",
       "execution_amount": "",
-      "selection_program_title": "전문임기제 가급(인공지능) 공무원 경채시험 서류전형",
+      "selection_program_title": "2027년도 「미래유망분야고졸인력양성사업」 신규 트랙",
       "eligibility_fields": {}
     }
   ],
