@@ -1,24 +1,24 @@
 {
   "category": "benefit",
-  "generated_at": "2026-12-07T07:10:05.734621+00:00",
+  "generated_at": "2026-12-08T10:25:03.603235+00:00",
   "operational_depth_note": "Deadline, eligibility, and selection-result signals are tracked separately; benefit summaries must not be treated as final application eligibility.",
   "summary": {
     "total_sources": 44,
     "tracked_sources": 7,
-    "fresh_sources": 1,
+    "fresh_sources": 2,
     "quiet_sources": 0,
     "stale_sources": 3,
     "missing_sources": 2,
-    "missing_event_sources": 1,
+    "missing_event_sources": 0,
     "unknown_event_date_sources": 0,
     "not_tracked_sources": 6,
     "skipped_disabled_sources": 31,
-    "collection_error_count": 5,
-    "unique_program_key_count": 19,
-    "deadline_with_program_key_events": 6,
+    "collection_error_count": 4,
+    "unique_program_key_count": 20,
+    "deadline_with_program_key_events": 5,
     "support_program_notice_events": 17,
-    "application_deadline_events": 6,
-    "eligibility_rule_events": 4,
+    "application_deadline_events": 5,
+    "eligibility_rule_events": 3,
     "selection_result_events": 5
   },
   "sources": [
@@ -165,21 +165,25 @@
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
       "status": "fresh",
-      "article_count": 10,
-      "event_count": 10,
-      "latest_event_at": "2026-12-07T09:42:58+00:00",
+      "article_count": 12,
+      "event_count": 12,
+      "latest_event_at": "2026-12-08T19:23:36+00:00",
       "age_days": 0.0,
-      "latest_title": "지정직업훈련시설의 인력, 시설·장비 요건 등에 관한 규정 일부개정안 행정예고",
-      "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200296",
+      "latest_title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "latest_url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
       "latest_program_id": "",
-      "latest_program_key": "title:고용노동부-공지:지정직업훈련시설의-인력-시설-장비-요건-등에-관한-규정-일부개정안-행정예고",
+      "latest_program_key": "title:고용노동부-공지:청년일자리도약장려금",
       "latest_application_deadline": "",
       "latest_application_channels": [],
       "latest_benefit_amounts": [],
       "latest_selection_result_date": "",
       "latest_selected_count": "",
       "latest_execution_amount": "",
-      "latest_eligibility_fields": {},
+      "latest_eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      },
       "skip_reason": null,
       "reenable_gate": null,
       "errors": []
@@ -218,22 +222,26 @@
       "tracked": true,
       "event_model": "eligibility_rule",
       "freshness_sla_days": 3,
-      "status": "missing_event",
-      "article_count": 1,
-      "event_count": 0,
-      "latest_event_at": null,
-      "age_days": null,
-      "latest_title": "",
-      "latest_url": "",
+      "status": "fresh",
+      "article_count": 2,
+      "event_count": 1,
+      "latest_event_at": "2026-12-08T17:08:17+00:00",
+      "age_days": 0.0,
+      "latest_title": "고용보험료의 지원 대상 및 지원 수준 등에 관한 고시 일부개정안 행정예고",
+      "latest_url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200412",
       "latest_program_id": "",
-      "latest_program_key": "",
+      "latest_program_key": "title:고용노동부-입법예고:고용보험료의-지원-대상-및-지원-수준-등에-관한-고시-일부개정안-행정예고",
       "latest_application_deadline": "",
       "latest_application_channels": [],
       "latest_benefit_amounts": [],
       "latest_selection_result_date": "",
       "latest_selected_count": "",
       "latest_execution_amount": "",
-      "latest_eligibility_fields": {},
+      "latest_eligibility_fields": {
+        "IncomeCondition": [
+          "보험료"
+        ]
+      },
       "skip_reason": null,
       "reenable_gate": null,
       "errors": []
@@ -354,10 +362,10 @@
       "event_model": "eligibility_rule",
       "freshness_sla_days": 3,
       "status": "stale",
-      "article_count": 15,
+      "article_count": 14,
       "event_count": 1,
       "latest_event_at": "2026-11-28T01:01:50+00:00",
-      "age_days": 9.26,
+      "age_days": 10.39,
       "latest_title": "2027 조리환경 식품매개감염병 감염관리 안내서 신청 안내",
       "latest_url": "https://news.seoul.go.kr/welfare/archives/585022",
       "latest_program_id": "585022",
@@ -385,10 +393,10 @@
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
       "status": "stale",
-      "article_count": 4,
-      "event_count": 4,
+      "article_count": 3,
+      "event_count": 3,
       "latest_event_at": "2026-12-01T13:37:15+00:00",
-      "age_days": 5.73,
+      "age_days": 6.87,
       "latest_title": "'이산가족, 우리 가족이자 이웃입니다' 웹툰 전시 개최",
       "latest_url": "https://news.seoul.go.kr/gov/archives/582230",
       "latest_program_id": "582230",
@@ -416,10 +424,10 @@
       "event_model": "support_program_notice",
       "freshness_sla_days": 3,
       "status": "stale",
-      "article_count": 3,
-      "event_count": 3,
+      "article_count": 2,
+      "event_count": 2,
       "latest_event_at": "2026-12-01T17:08:36+00:00",
-      "age_days": 5.58,
+      "age_days": 6.72,
       "latest_title": "컬리,카카오 입점이 고민이라면? 12.10(목) 소상공인 온라인MD웨비나 참여기업 모집",
       "latest_url": "https://news.seoul.go.kr/economy/archives/575506",
       "latest_program_id": "575506",
@@ -560,7 +568,7 @@
       "event_model": "",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 3,
+      "article_count": 4,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -641,7 +649,7 @@
       "event_model": "",
       "freshness_sla_days": null,
       "status": "not_tracked",
-      "article_count": 10,
+      "article_count": 8,
       "event_count": 0,
       "latest_event_at": null,
       "age_days": null,
@@ -1232,6 +1240,72 @@
     {
       "source": "고용노동부 공지",
       "event_model": "support_program_notice",
+      "title": "2027년도 「청년일자리도약장려금 사업」 민간위탁 운영기관 모집 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200422",
+      "event_at": "2026-12-08T19:23:36+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:청년일자리도약장려금",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      }
+    },
+    {
+      "source": "고용노동부 입법예고",
+      "event_model": "eligibility_rule",
+      "title": "고용보험료의 지원 대상 및 지원 수준 등에 관한 고시 일부개정안 행정예고",
+      "url": "https://www.moel.go.kr/info/lawinfo/lawmaking/view.do?bbs_seq=20261200412",
+      "event_at": "2026-12-08T17:08:17+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-입법예고:고용보험료의-지원-대상-및-지원-수준-등에-관한-고시-일부개정안-행정예고",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {
+        "IncomeCondition": [
+          "보험료"
+        ]
+      }
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "제3기 고용노동부 2030청년자문단 모집공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200368",
+      "event_at": "2026-12-07T17:18:24+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:제3기-고용노동부-2030청년자문단-모집공고",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      }
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
       "title": "지정직업훈련시설의 인력, 시설·장비 요건 등에 관한 규정 일부개정안 행정예고",
       "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261200296",
       "event_at": "2026-12-07T09:42:58+00:00",
@@ -1550,108 +1624,6 @@
       }
     },
     {
-      "source": "고용노동부 공지",
-      "event_model": "selection_result",
-      "title": "일반직 공무원(행정7급) 경력경쟁채용시험 최종합격자 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101062",
-      "event_at": "2026-11-30T14:00:02+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:일반직-공무원-행정7급-경력경쟁채용시험-최종합격자-공고",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "일반직 공무원(행정7급) 경력경쟁채용시험",
-      "eligibility_fields": {}
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "support_program_notice",
-      "title": "일반직 공무원(행정7급) 경력경쟁채용시험 최종합격자 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101062",
-      "event_at": "2026-11-30T14:00:02+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:일반직-공무원-행정7급-경력경쟁채용시험-최종합격자-공고",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "일반직 공무원(행정7급) 경력경쟁채용시험",
-      "eligibility_fields": {}
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "selection_result",
-      "title": "2026년 청년미래플러스 사업 우수사례 선정 결과",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101003",
-      "event_at": "2026-11-30T10:08:34+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:2026년-청년미래플러스-사업-우수사례-선정-결과",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "2026년 청년미래플러스 사업 우수사례",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "청년"
-        ]
-      }
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "support_program_notice",
-      "title": "2026년 청년미래플러스 사업 우수사례 선정 결과",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101003",
-      "event_at": "2026-11-30T10:08:34+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:2026년-청년미래플러스-사업-우수사례-선정-결과",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "2026년 청년미래플러스 사업 우수사례",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "청년"
-        ]
-      }
-    },
-    {
-      "source": "고용노동부 공지",
-      "event_model": "support_program_notice",
-      "title": "장애인고용촉진및직업재활기금 집합투자기구평가회사 선정 공고",
-      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100999",
-      "event_at": "2026-11-30T09:52:12+00:00",
-      "program_id": "",
-      "program_key": "title:고용노동부-공지:장애인고용촉진및직업재활기금-집합투자기구평가회사-선정-공고",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "TargetGroup": [
-          "장애인"
-        ]
-      }
-    },
-    {
       "source": "서울시 경제",
       "event_model": "application_deadline",
       "title": "KIST와 함께하는 과학 진로 특강 시리즈 (4,5회차) 참여자 모집 안내",
@@ -1776,6 +1748,108 @@
       }
     },
     {
+      "source": "고용노동부 공지",
+      "event_model": "selection_result",
+      "title": "일반직 공무원(행정7급) 경력경쟁채용시험 최종합격자 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101062",
+      "event_at": "2026-11-30T14:00:02+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:일반직-공무원-행정7급-경력경쟁채용시험-최종합격자-공고",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "일반직 공무원(행정7급) 경력경쟁채용시험",
+      "eligibility_fields": {}
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "일반직 공무원(행정7급) 경력경쟁채용시험 최종합격자 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101062",
+      "event_at": "2026-11-30T14:00:02+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:일반직-공무원-행정7급-경력경쟁채용시험-최종합격자-공고",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "일반직 공무원(행정7급) 경력경쟁채용시험",
+      "eligibility_fields": {}
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "selection_result",
+      "title": "2026년 청년미래플러스 사업 우수사례 선정 결과",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101003",
+      "event_at": "2026-11-30T10:08:34+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:2026년-청년미래플러스-사업-우수사례-선정-결과",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "2026년 청년미래플러스 사업 우수사례",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      }
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "2026년 청년미래플러스 사업 우수사례 선정 결과",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261101003",
+      "event_at": "2026-11-30T10:08:34+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:2026년-청년미래플러스-사업-우수사례-선정-결과",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "2026년 청년미래플러스 사업 우수사례",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "청년"
+        ]
+      }
+    },
+    {
+      "source": "고용노동부 공지",
+      "event_model": "support_program_notice",
+      "title": "장애인고용촉진및직업재활기금 집합투자기구평가회사 선정 공고",
+      "url": "https://www.moel.go.kr/news/notice/noticeView.do?bbs_seq=20261100999",
+      "event_at": "2026-11-30T09:52:12+00:00",
+      "program_id": "",
+      "program_key": "title:고용노동부-공지:장애인고용촉진및직업재활기금-집합투자기구평가회사-선정-공고",
+      "application_deadline": "",
+      "application_start_date": "",
+      "application_channels": [],
+      "benefit_amounts": [],
+      "selection_result_date": "",
+      "selected_count": "",
+      "execution_amount": "",
+      "selection_program_title": "",
+      "eligibility_fields": {
+        "TargetGroup": [
+          "장애인"
+        ]
+      }
+    },
+    {
       "source": "서울시 복지",
       "event_model": "selection_result",
       "title": "(공지)(#추천명단)장애인 특별공급 기관추천 선정자 공고 명단 일부 변경 공지",
@@ -1794,120 +1868,6 @@
       "eligibility_fields": {
         "TargetGroup": [
           "장애인"
-        ]
-      }
-    },
-    {
-      "source": "서울시 정책뉴스",
-      "event_model": "eligibility_rule",
-      "title": "서울온 만족도 조사",
-      "url": "https://news.seoul.go.kr/gov/archives/582085",
-      "event_at": "2026-11-24T10:43:35+00:00",
-      "program_id": "582085",
-      "program_key": "id:582085",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [
-        "online"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 정책뉴스",
-      "event_model": "support_program_notice",
-      "title": "서울온 만족도 조사",
-      "url": "https://news.seoul.go.kr/gov/archives/582085",
-      "event_at": "2026-11-24T10:43:35+00:00",
-      "program_id": "582085",
-      "program_key": "id:582085",
-      "application_deadline": "",
-      "application_start_date": "",
-      "application_channels": [
-        "online"
-      ],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 경제",
-      "event_model": "application_deadline",
-      "title": "강북노동자복지관 입주단체 모집",
-      "url": "https://news.seoul.go.kr/economy/archives/575212",
-      "event_at": "2026-11-16T00:00:00+00:00",
-      "program_id": "575212",
-      "program_key": "id:575212",
-      "application_deadline": "2026-11-16",
-      "application_start_date": "2028-09-24",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 경제",
-      "event_model": "eligibility_rule",
-      "title": "강북노동자복지관 입주단체 모집",
-      "url": "https://news.seoul.go.kr/economy/archives/575212",
-      "event_at": "2026-11-17T18:08:24+00:00",
-      "program_id": "575212",
-      "program_key": "id:575212",
-      "application_deadline": "2026-11-16",
-      "application_start_date": "2028-09-24",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
-        ]
-      }
-    },
-    {
-      "source": "서울시 경제",
-      "event_model": "support_program_notice",
-      "title": "강북노동자복지관 입주단체 모집",
-      "url": "https://news.seoul.go.kr/economy/archives/575212",
-      "event_at": "2026-11-17T18:08:24+00:00",
-      "program_id": "575212",
-      "program_key": "id:575212",
-      "application_deadline": "2026-11-16",
-      "application_start_date": "2028-09-24",
-      "application_channels": [],
-      "benefit_amounts": [],
-      "selection_result_date": "",
-      "selected_count": "",
-      "execution_amount": "",
-      "selection_program_title": "",
-      "eligibility_fields": {
-        "Region": [
-          "서울"
         ]
       }
     }
@@ -1949,10 +1909,9 @@
     ]
   },
   "errors": [
+    "http://www.mafra.go.kr/bbs/home/792/582525/artclView.do: summary is missing or not a string",
     "http://www.mafra.go.kr/bbs/home/792/582516/artclView.do: summary is missing or not a string",
     "http://www.mafra.go.kr/bbs/home/792/582517/artclView.do: summary is missing or not a string",
-    "http://www.mafra.go.kr/bbs/home/792/582497/artclView.do: summary is missing or not a string",
-    "http://www.mafra.go.kr/bbs/home/792/582459/artclView.do: summary is missing or not a string",
-    "http://www.mafra.go.kr/bbs/home/792/582409/artclView.do: summary is missing or not a string"
+    "http://www.mafra.go.kr/bbs/home/792/582497/artclView.do: summary is missing or not a string"
   ]
 }
