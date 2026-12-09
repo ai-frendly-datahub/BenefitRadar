@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-09",
+  "category": "benefit",
+  "article_count": 50,
+  "source_count": 9,
+  "matched_count": 50,
+  "top_entities": [
+    {
+      "name": "BenefitProgramKey",
+      "count": 50
+    },
+    {
+      "name": "SourceSignal",
+      "count": 36
+    },
+    {
+      "name": "BenefitProgramId",
+      "count": 35
+    },
+    {
+      "name": "GovernmentPolicy",
+      "count": 32
+    },
+    {
+      "name": "TargetDemographic",
+      "count": 23
+    },
+    {
+      "name": "EligibilityTargetGroup",
+      "count": 22
+    },
+    {
+      "name": "EligibilityRegion",
+      "count": 21
+    },
+    {
+      "name": "EmploymentBenefit",
+      "count": 21
+    },
+    {
+      "name": "SubsidyProgram",
+      "count": 20
+    },
+    {
+      "name": "HousingAssistance",
+      "count": 14
+    },
+    {
+      "name": "OperationalEvent",
+      "count": 13
+    },
+    {
+      "name": "HealthBenefit",
+      "count": 9
+    },
+    {
+      "name": "SocialWelfare",
+      "count": 9
+    },
+    {
+      "name": "SelectionProgramTitle",
+      "count": 5
+    },
+    {
+      "name": "ApplicationDeadline",
+      "count": 5
+    },
+    {
+      "name": "Eligibility",
+      "count": 4
+    },
+    {
+      "name": "ApplicationStartDate",
+      "count": 4
+    },
+    {
+      "name": "FamilySupport",
+      "count": 2
+    },
+    {
+      "name": "ApplicationChannel",
+      "count": 2
+    },
+    {
+      "name": "EligibilityIncomeCondition",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "서울시 복지": 16,
+    "고용노동부 공지": 13,
+    "KFF Health News": 7,
+    "고용노동부 입법예고": 2,
+    "Government Executive": 4,
+    "Federal News Network": 1,
+    "Tax Foundation": 2,
+    "서울시 경제": 2,
+    "서울시 정책뉴스": 3
+  },
+  "generated_at": "2026-12-09T10:29:48.638959+00:00",
+  "repo": "BenefitRadar",
+  "ontology_version": "0.1.0",
+  "event_models": [
+    "govsupport.support_program_notice",
+    "govsupport.application_deadline",
+    "govsupport.eligibility_rule",
+    "govsupport.selection_result"
+  ],
+  "ontology_metadata": {}
+}
